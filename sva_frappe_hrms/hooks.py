@@ -247,4 +247,4 @@ add_to_apps_screen = [
 # ignore_translatable_strings_from = []
 
 
-website_route_rules = [{'from_route': '/frontend/<path:app_path>', 'to_route': 'frontend'}, {'from_route': '/sva_hrms/<path:app_path>', 'to_route': 'sva_hrms'},]
+website_route_rules = [{'from_route': '/frontend/<path:app_path>', 'to_route': 'frontend'}, {'from_route': '/frontend/<path:app_path>', 'to_route': 'frontend'}, {'from_route': '/sva_hrms/<path:app_path>', 'to_route': 'sva_hrms'},]
