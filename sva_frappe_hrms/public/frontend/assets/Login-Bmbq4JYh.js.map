@@ -1,0 +1,1 @@
+{"version":3,"file":"Login-Bmbq4JYh.js","sources":["../../../../frontend/src/pages/Login.vue"],"sourcesContent":["<script setup>\n</script>\n\n<template>\n  <h1 class=\"text-3xl font-bold text-center mt-20\">Login Page</h1>\n</template>"],"names":["_hoisted_1","_createElementBlock"],"mappings":"4DAIMA,EAAA,CAAA,MAAM,sCAAsC,6BAAhDC,EAAgE,KAAhED,EAAiD,YAAU"}

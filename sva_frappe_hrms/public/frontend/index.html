@@ -1,11 +1,21 @@
-<!doctype html>
-<html lang="en" class="h-full">
+<!DOCTYPE html>
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <link rel="icon" href="/assets/sva_frappe_hrms/frontend/favicon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>SVA HRMS</title>
+    <title>Frappe UI Starter</title>
+    <script type="module" crossorigin src="/assets/sva_frappe_hrms/frontend/assets/index-DBUJ45Nl.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/sva_frappe_hrms/frontend/assets/index-BwDYV6u_.css">
   </head>
-  <body class="h-full">
-    <div id="app" class="h-full"></div>
-  </body>
+  <body>
+    <div id="app"></div>
+  
+          <script>
+              {% for key in boot %}
+              window["{{ key }}"] = {{ boot[key] | tojson }};
+              {% endfor %}
+          </script>
+          </body>
+          
 </html>

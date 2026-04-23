@@ -4,7 +4,7 @@ import { session } from "./data/session"
 
 const routes = [
 	{
-		path: "/",
+		path: "/h",
 		name: "Home",
 		component: () => import("@/pages/Home.vue"),
 	},
