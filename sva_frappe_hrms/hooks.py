@@ -10,16 +10,15 @@ app_license = "mit"
 
 # required_apps = []
 
-# Each item in the list will be shown as an app in the apps page
-# add_to_apps_screen = [
-# 	{
-# 		"name": "sva_frappe_hrms",
-# 		"logo": "/assets/sva_frappe_hrms/logo.png",
-# 		"title": "Sva Frappe Hrms",
-# 		"route": "/sva_frappe_hrms",
-# 		"has_permission": "sva_frappe_hrms.api.permission.has_app_permission"
-# 	}
-# ]
+add_to_apps_screen = [
+	{
+		"name": "sva_frappe_hrms",
+		"logo": "/assets/sva_frappe_hrms/logo.png",
+		"title": "SVA HRMS",
+		"route": "/sva_hrms",
+		"has_permission": "sva_frappe_hrms.api.permission.has_app_permission"
+	}
+]
 
 # Includes in <head>
 # ------------------
@@ -247,3 +246,5 @@ app_license = "mit"
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
 
+
+website_route_rules = [{'from_route': '/frontend/<path:app_path>', 'to_route': 'frontend'}, {'from_route': '/sva_hrms/<path:app_path>', 'to_route': 'sva_hrms'},]

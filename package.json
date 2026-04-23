@@ -1,0 +1,15 @@
+{
+  "name": "sva_frappe_hrms",
+  "version": "1.0.0",
+  "description": "sva",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "postinstall": "cd sva_hrms && yarn install",
+    "dev": "cd sva_hrms && yarn dev",
+    "build": "cd sva_hrms && yarn build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
